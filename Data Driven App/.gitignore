@@ -1,0 +1,12 @@
+.vs/
+*.user
+*.suo
+obj/
+x64/
+Debug/
+Release/
+bin/*
+!bin/data/
+!bin/data/**
+.env
+.env.*
